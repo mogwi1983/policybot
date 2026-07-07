@@ -25,7 +25,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: JamesRodriguez/policybot@v1
+      - uses: mogwi1983/policybot@v1
         with:
           github-token: ${{ github.token }}
 ```
